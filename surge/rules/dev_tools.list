@@ -1,0 +1,29 @@
+# 容器与镜像仓库
+.gcr.io
+.ghcr.io
+pkg-containers.githubusercontent.com
+.docker.com
+.docker.io
+.quay.io
+
+# 包管理与语言生态
+.golang.org
+.pkg.go.dev
+.npmjs.org
+.npmjs.com
+.pypi.org
+.pythonhosted.org
+.brew.sh
+.crates.io
+.rust-lang.org
+
+# 代码托管、IDE 与社区
+.gitlab.com
+.stackoverflow.com
+.stackexchange.com
+.huggingface.co
+.hf.co
+.vercel.com
+.jetbrains.com
+.visualstudio.com
+.vscode.dev
